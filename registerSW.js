@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/maderapp-x9q4/sw.js', { scope: '/maderapp-x9q4/' })})}
